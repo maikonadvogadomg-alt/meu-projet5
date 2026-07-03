@@ -1,2 +1,2 @@
-# meu-projet5
-Criado pelo APK Builder · GitHub: maikonadvogadomg-alt/ide-@main
+# ide-
+PWA publicado pelo APK Builder
